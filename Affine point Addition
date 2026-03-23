@@ -1,0 +1,11 @@
+p = 37
+prec = 2
+
+K = Qp(p, prec)
+
+a = K(24 + 31*p )
+b = K(21 + 33*p)
+
+print("a/b =", a/b)
+print("expansion =", (a/b).expansion())
+ code for p-adic division
